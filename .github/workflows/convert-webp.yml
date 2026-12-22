@@ -1,0 +1,93 @@
+name: Converter imagens para WebP
+
+on:
+  push:
+    branches: [ main ]
+    paths: [ "img/**" ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  convert_webp:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: true
+
+      - name: Instalar dependências
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y imagemagick webp
+
+      - name: Verificar suporte a WebP no ImageMagick (debug)
+        run: |
+          if command -v magick >/dev/null 2>&1; then
+            magick -version
+            magick -list format | grep -i webp || true
+          else
+            convert -version
+            convert -list format | grep -i webp || true
+          fi
+
+      - name: Converter PNG/JPG/JPEG -> WebP com auto-orient (com fallback)
+        shell: bash
+        run: |
+          set -euo pipefail
+          converted=0
+
+          # Função para converter um ficheiro respeitando auto-orient e garantindo WebP mesmo sem delegate
+          convert_to_webp() {
+            local in="$1"
+            local out="${in%.*}.webp"
+
+            # Só converte se não existir ou se o original for mais recente
+            if [[ ! -f "$out" || "$in" -nt "$out" ]]; then
+              if command -v magick >/dev/null 2>&1; then
+                # Tenta via ImageMagick (IM7)
+                if magick -list format | grep -qi 'WEBP'; then
+                  magick "$in" -auto-orient -strip -quality 80 "$out"
+                else
+                  # Fallback via cwebp se IM não tiver delegate WEBP
+                  tmp="$(mktemp --suffix=.jpg)"
+                  magick "$in" -auto-orient -strip -quality 95 "$tmp"
+                  cwebp -q 80 "$tmp" -o "$out"
+                  rm -f "$tmp"
+                fi
+              else
+                # IM6 (convert)
+                if convert -list format | grep -qi 'WEBP'; then
+                  convert "$in" -auto-orient -strip -quality 80 "$out"
+                else
+                  # Fallback via cwebp
+                  tmp="$(mktemp --suffix=.jpg)"
+                  convert "$in" -auto-orient -strip -quality 95 "$tmp"
+                  cwebp -q 80 "$tmp" -o "$out"
+                  rm -f "$tmp"
+                fi
+              fi
+              echo "Convertido: $in -> $out"
+              converted=$((converted+1))
+            fi
+          }
+
+          # Percorre todos os ficheiros no diretório ./img com extensões desejadas (case-insensitive)
+          while IFS= read -r -d '' f; do
+            convert_to_webp "$f"
+          done < <(find ./img -type f \( -iname '*.png' -o -iname '*.jpg' -o -iname '*.jpeg' \) -print0)
+
+          echo "TOTAL_CONVERTED=$converted" >> "$GITHUB_ENV"
+
+      - name: Commit e push das WebP geradas
+        if: env.TOTAL_CONVERTED != '0'
+        run: |
+          git config user.name "${GITHUB_ACTOR}"
+          git config user.email "${GITHUB_ACTOR}@users.noreply.github.com"
+          git add img
+          git commit -m "Geradas WebP com auto-orient (${TOTAL_CONVERTED} ficheiros)"
+          git push
