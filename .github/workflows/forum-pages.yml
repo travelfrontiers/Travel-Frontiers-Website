@@ -8,6 +8,7 @@ on:
       - 'scripts/build-forum-pages.py'
       - 'scripts/forum-pages-requirements.txt'
       - 'scripts/verify-forum-pages.py'
+      - 'scripts/prepare-pages-preview.py'
       - 'forum/**'
       - 'admin/**'
       - 'en/**'
@@ -59,6 +60,7 @@ jobs:
           node --check forum/script.js
           python scripts/build-forum-pages.py --out _pages
           python scripts/verify-forum-pages.py _pages
+          python scripts/prepare-pages-preview.py _pages --base /Travel-Frontiers-Website
       - name: Confirm the Pages publishing mode
         id: pages-mode
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
