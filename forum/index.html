@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- FORUM_GENERATED_HEAD -->
+    <title>Fórum de Viagens - Destinos, Restaurantes e Dicas | Travel Frontiers</title>
+    <meta name="description" content="Explore o fórum de viagens com dicas de destinos, recomendações de restaurantes e experiências autênticas compartilhadas por viajantes.">
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="/public/site-theme.js?v=20261115"></script>
+    <link rel="stylesheet" href="/public/site-theme.css?v=20261115">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="./style.css?v=20261220-journey">
+</head>
+<body class="forum-page">
+    <!-- Header — Matching main site glassmorphism style -->
+    <header class="header">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <a href="/" data-site-home>
+                        <picture>
+                            <source srcset="/img/TF_globnobg2.webp" type="image/webp">
+                            <img src="/img/logo-new-TF2.png" alt="" class="logo-image">
+                        </picture>
+                        <span class="logo-text">Travel Frontiers</span>
+                    </a>
+                </div>
+                <nav class="nav-desktop">
+                    <a href="/#home" data-site-section="home" data-translate="nav.home">Início</a>
+                    <a href="/#about" data-site-section="about" data-translate="nav.about">Sobre</a>
+                    <a href="/#services" data-site-section="services" data-translate="nav.services">Serviços</a>
+                    <a href="/forum/" data-forum-nav aria-current="page" data-translate="nav.forum">Fórum</a>
+                    <a href="/#testimonials" data-site-section="testimonials" data-translate="nav.testimonials">Testemunhos</a>
+                    <a href="https://promo.travelfrontiers.pt/pt/pedido" data-request-form-link data-translate="nav.contact">Contacto</a>
+                    <a href="https://promo.travelfrontiers.pt/pt" data-promo-nav data-translate="nav.promotions">Promoções</a>
+                </nav>
+                <div class="nav-actions">
+                    <button type="button" class="site-theme-button" data-theme-toggle>
+                        <span class="theme-dark"><span aria-hidden="true">☾</span><span class="theme-action-label" data-translate="theme.dark">Ativar modo escuro</span></span>
+                        <span class="theme-light"><span aria-hidden="true">☀︎</span><span class="theme-action-label" data-translate="theme.light">Ativar modo claro</span></span>
+                    </button>
+                    <div class="language-selector">
+                        <button type="button" class="lang-button" id="currentLang" aria-controls="langDropdown" aria-expanded="false">
+                            <span aria-hidden="true">🌐</span>
+                            <span id="langCode">PT</span>
+                        </button>
+                        <div class="lang-dropdown" id="langDropdown">
+                            <button type="button" onclick="changeForumLanguage('pt')">Português</button>
+                            <button type="button" onclick="changeForumLanguage('en')">English</button>
+                            <button type="button" onclick="changeForumLanguage('fr')">Français</button>
+                        </div>
+                    </div>
+                    <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu" aria-controls="mobileMenu" aria-expanded="false">
+                        <span></span><span></span><span></span>
+                    </button>
+                </div>
+            </div>
+            <nav class="nav-mobile" id="mobileMenu">
+                <a href="/#home" data-site-section="home" data-translate="nav.home">Início</a>
+                <a href="/#about" data-site-section="about" data-translate="nav.about">Sobre</a>
+                <a href="/#services" data-site-section="services" data-translate="nav.services">Serviços</a>
+                <a href="/forum/" data-forum-nav aria-current="page" data-translate="nav.forum">Fórum</a>
+                <a href="/#testimonials" data-site-section="testimonials" data-translate="nav.testimonials">Testemunhos</a>
+                <a href="https://promo.travelfrontiers.pt/pt/pedido" data-request-form-link data-translate="nav.contact">Contacto</a>
+                <a href="https://promo.travelfrontiers.pt/pt" data-promo-nav data-translate="nav.promotions">Promoções</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Forum Main Section -->
+    <main class="forum-container">
+        <section class="forum-hero">
+            <h1>Travel Frontiers <span>Forum</span></h1>
+            <p data-translate="hero.subtitle">Descubra destinos, restaurantes e dicas de viagem compartilhadas pela comunidade</p>
+        </section>
+
+        <!-- Filter/Category Section -->
+        <section class="forum-filters">
+            <div class="filter-wrapper">
+                <input type="text" id="searchInput" placeholder="🔍 Pesquisar posts..." class="search-box" data-translate-placeholder="search.placeholder">
+                <div class="category-filters">
+                    <button class="filter-btn active" data-filter="all" data-translate="filter.all">Todos</button>
+                    <button class="filter-btn" data-filter="destinos" data-translate="filter.destinations">Destinos</button>
+                    <button class="filter-btn" data-filter="restaurants" data-translate="filter.restaurants">Restaurantes</button>
+                    <button class="filter-btn" data-filter="dicas" data-translate="filter.tips">Dicas de Viagem</button>
+                    <button class="filter-btn" data-filter="atividades" data-translate="filter.activities">Atividades</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Posts Grid -->
+        <section class="forum-posts">
+            <div id="postsContainer" class="posts-grid">
+                <!-- FORUM_GENERATED_CARDS -->
+                <div class="loading" data-translate="loading">Carregando posts...</div>
+            </div>
+        </section>
+
+        <!-- No Results Message -->
+        <section id="noResults" class="no-results hidden">
+            <p data-translate="noResults">Nenhum post encontrado. Tente outra pesquisa!</p>
+        </section>
+    </main>
+
+    <!-- Footer — Dark matching main site -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 Travel Frontiers. <span data-translate="footer.rights">Todos os direitos reservados.</span></p>
+            <a href="https://www.travelfrontiers.pt/" data-translate="footer.backToSite">Voltar ao site</a>
+        </div>
+    </footer>
+
+    <script src="./script.js?v=20261220-journey"></script>
+</body>
+</html>

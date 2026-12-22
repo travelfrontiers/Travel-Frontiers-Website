@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- FORUM_GENERATED_HEAD -->
+    <title>Post - Travel Frontiers Forum</title>
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="/public/site-theme.js?v=20261115"></script>
+    <link rel="stylesheet" href="/public/site-theme.css?v=20261115">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="/forum/style.css?v=20261220-journey">
+</head>
+<body class="forum-page">
+    <!-- Header — Matching main site glassmorphism style -->
+    <header class="header">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <a href="/" data-site-home>
+                        <picture>
+                            <source srcset="/img/TF_globnobg2.webp" type="image/webp">
+                            <img src="/img/logo-new-TF2.png" alt="" class="logo-image">
+                        </picture>
+                        <span class="logo-text">Travel Frontiers</span>
+                    </a>
+                </div>
+                <nav class="nav-desktop">
+                    <a href="/#home" data-site-section="home" data-translate="nav.home">Início</a>
+                    <a href="/#about" data-site-section="about" data-translate="nav.about">Sobre</a>
+                    <a href="/#services" data-site-section="services" data-translate="nav.services">Serviços</a>
+                    <a href="/forum/" data-forum-nav aria-current="page" data-translate="nav.forum">Fórum</a>
+                    <a href="/#testimonials" data-site-section="testimonials" data-translate="nav.testimonials">Testemunhos</a>
+                    <a href="https://promo.travelfrontiers.pt/pt/pedido" data-request-form-link data-translate="nav.contact">Contacto</a>
+                    <a href="https://promo.travelfrontiers.pt/pt" data-promo-nav data-translate="nav.promotions">Promoções</a>
+                </nav>
+                <div class="nav-actions">
+                    <button type="button" class="site-theme-button" data-theme-toggle>
+                        <span class="theme-dark"><span aria-hidden="true">☾</span><span class="theme-action-label" data-translate="theme.dark">Ativar modo escuro</span></span>
+                        <span class="theme-light"><span aria-hidden="true">☀︎</span><span class="theme-action-label" data-translate="theme.light">Ativar modo claro</span></span>
+                    </button>
+                    <div class="language-selector">
+                        <button type="button" class="lang-button" id="currentLang" aria-controls="langDropdown" aria-expanded="false">
+                            <span aria-hidden="true">🌐</span>
+                            <span id="langCode">PT</span>
+                        </button>
+                        <div class="lang-dropdown" id="langDropdown">
+                            <button type="button" data-guide-lang="pt" onclick="changeForumLanguage('pt')">Português</button>
+                            <button type="button" data-guide-lang="en" onclick="changeForumLanguage('en')">English</button>
+                            <button type="button" data-guide-lang="fr" onclick="changeForumLanguage('fr')">Français</button>
+                        </div>
+                    </div>
+                    <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu" aria-controls="mobileMenu" aria-expanded="false">
+                        <span></span><span></span><span></span>
+                    </button>
+                </div>
+            </div>
+            <nav class="nav-mobile" id="mobileMenu">
+                <a href="/#home" data-site-section="home" data-translate="nav.home">Início</a>
+                <a href="/#about" data-site-section="about" data-translate="nav.about">Sobre</a>
+                <a href="/#services" data-site-section="services" data-translate="nav.services">Serviços</a>
+                <a href="/forum/" data-forum-nav aria-current="page" data-translate="nav.forum">Fórum</a>
+                <a href="/#testimonials" data-site-section="testimonials" data-translate="nav.testimonials">Testemunhos</a>
+                <a href="https://promo.travelfrontiers.pt/pt/pedido" data-request-form-link data-translate="nav.contact">Contacto</a>
+                <a href="https://promo.travelfrontiers.pt/pt" data-promo-nav data-translate="nav.promotions">Promoções</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Post Content -->
+    <main class="post-container">
+        <!-- Breadcrumb -->
+        <nav class="post-breadcrumb" aria-label="breadcrumb">
+            <a id="breadcrumbBack" href="/forum/">← <span data-translate="nav.forum">Fórum</span></a>
+        </nav>
+
+        <!-- Loading State -->
+        <div id="postLoading" class="loading" data-translate="loading.post">Carregando post...</div>
+
+        <!-- Post Article -->
+        <article id="postContent" class="post-article hidden">
+            <header class="post-header">
+                <h1 id="postTitle"></h1>
+                <div class="post-meta">
+                    <span id="postAuthor" class="meta-author"></span>
+                    <span id="postDate" class="meta-date"></span>
+                    <span id="postReadTime" class="meta-readtime"></span>
+                    <span id="postDestination" class="meta-destination"></span>
+                </div>
+                <div id="postTags" class="post-tags hidden"></div>
+                <img id="postImage" src="" alt="" class="post-thumbnail">
+            </header>
+
+            <div class="post-body">
+                <div id="postBody" class="post-text"></div>
+                <a id="guideQuote" class="guide-quote" hidden></a>
+
+                <!-- Affiliate Link (if applicable) -->
+                <div id="affiliateSection" class="affiliate-section hidden">
+                    <div class="affiliate-box">
+                        <a id="affiliateLink" href="" target="_blank" rel="noopener noreferrer" class="affiliate-button">
+                            <span id="affiliateText"></span>
+                            <span class="affiliate-icon">→</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Author Bio Card -->
+                <section class="author-bio-card">
+                    <div class="author-bio-avatar">
+                        <img src="https://www.travelfrontiers.pt/img/logo-newTF.png" alt="Tiago Ferreira - Travel Frontiers" class="author-img">
+                    </div>
+                    <div class="author-bio-info">
+                        <div class="author-bio-header">
+                            <h4 class="author-name">Tiago Ferreira</h4>
+                            <span id="authorRole" class="author-badge">Consultor Certificado · RNAVT 3301</span>
+                        </div>
+                        <p id="authorBio" class="author-desc">
+                            Mais de 15 anos a explorar o mundo e 40+ países visitados. Especialista em desenhar viagens personalizadas com o equilíbrio perfeito entre qualidade, autenticidade e tranquilidade.
+                        </p>
+                    </div>
+                </section>
+
+                <!-- CTA Section -->
+                <section class="post-cta">
+                    <div class="cta-box">
+                        <h3 id="ctaTitle"></h3>
+                        <a id="ctaButton" href="#" class="btn btn-primary">Contact me</a>
+                    </div>
+                </section>
+
+                <!-- Related Posts -->
+                <section id="relatedSection" class="related-posts hidden">
+                    <h3 data-translate="post.readAlso">Leia Também</h3>
+                    <div id="relatedContainer" class="related-grid"></div>
+                </section>
+            </div>
+
+            <!-- Like & Share Section -->
+            <footer class="post-footer">
+                <div class="footer-actions">
+                    <div id="sharedLike" hidden>
+                        <button id="sharedLikeButton" type="button" class="like-button" aria-pressed="false">
+                            <span aria-hidden="true">♥</span> <span id="sharedLikeLabel">Gosto</span> <span id="sharedLikeCount" hidden></span>
+                        </button>
+                        <span id="sharedLikeStatus" role="status" class="form-feedback"></span>
+                    </div>
+
+                    <div class="share-bar">
+                        <span class="share-label" data-translate="post.share">Partilhar:</span>
+                        <!-- Social logos from Bootstrap Icons v1.13.1 (MIT). -->
+                        <a id="shareWhatsApp" href="#" target="_blank" rel="noopener noreferrer" class="share-btn share-icon share-wa" title="WhatsApp">
+                            <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                              <path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"/>
+                            </svg>
+                            <span class="share-icon-label" data-translate="post.shareOnWhatsApp">Partilhar no WhatsApp</span>
+                        </a>
+                        <a id="shareFacebook" href="#" target="_blank" rel="noopener noreferrer" class="share-btn share-icon share-fb" title="Facebook">
+                            <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                              <path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951"/>
+                            </svg>
+                            <span class="share-icon-label" data-translate="post.shareOnFacebook">Partilhar no Facebook</span>
+                        </a>
+                        <a id="shareTwitter" href="#" target="_blank" rel="noopener noreferrer" class="share-btn share-icon share-tw" title="X">
+                            <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                              <path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z"/>
+                            </svg>
+                            <span class="share-icon-label" data-translate="post.shareOnX">Partilhar no X</span>
+                        </a>
+                        <button id="shareInstagram" type="button" class="share-btn share-icon share-ig" title="Instagram" aria-controls="instagramShare" aria-expanded="false">
+                            <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                              <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"/>
+                            </svg>
+                            <span class="share-icon-label" data-translate="post.shareOnInstagram">Partilhar no Instagram</span>
+                        </button>
+                        <button id="shareCopy" class="share-btn share-copy" title="Copiar link">
+                            <span id="copyBtnText" data-translate="post.copyLink">Copiar Link</span>
+                        </button>
+                    </div>
+                </div>
+                <div id="instagramShare" class="instagram-share" hidden>
+                    <p id="instagramShareStatus" role="status"></p>
+                    <label for="instagramShareUrl" data-translate="post.articleLink">Link do artigo</label>
+                    <input id="instagramShareUrl" type="url" readonly>
+                    <p data-translate="post.instagramHelp">Cola o link numa mensagem ou no sticker Link de um Story.</p>
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="share-btn share-ig" data-translate="post.openInstagram">Abrir Instagram</a>
+                </div>
+            </footer>
+        </article>
+
+        <!-- Comments Section -->
+        <section id="commentsSection" class="comments-section hidden">
+            <h2 data-translate="comments.title">Comentários</h2>
+
+            <!-- Comments List -->
+            <div id="commentsList" class="comments-list">
+                <!-- Approved comments loaded here -->
+            </div>
+
+            <!-- Comment Form -->
+            <form id="commentForm" class="comment-form">
+                <div hidden aria-hidden="true"><label>Deixar vazio <input name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+                <h3 data-translate="comments.leaveComment">Deixe um Comentário</h3>
+                
+                <div class="form-group">
+                    <label for="commenterName" data-translate="comments.name">Nome *</label>
+                    <input type="text" id="commenterName" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="commenterEmail">Email *</label>
+                    <input type="email" id="commenterEmail" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="commenterText" data-translate="comments.comment">Comentário *</label>
+                    <textarea id="commenterText" name="comment" rows="4" required></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary" data-translate="comments.submit">Enviar Comentário</button>
+                <div id="formFeedback" class="form-feedback hidden"></div>
+                <p class="form-note" data-translate="comments.moderation">Os comentários serão moderados antes de aparecer.</p>
+            </form>
+        </section>
+    </main>
+
+    <!-- Footer — Dark matching main site -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 Travel Frontiers. <span data-translate="footer.rights">Todos os direitos reservados.</span></p>
+            <a href="https://www.travelfrontiers.pt/" data-translate="footer.backToSite">Voltar ao site</a>
+        </div>
+    </footer>
+
+    <script src="/forum/script.js?v=20261220-journey"></script>
+</body>
+</html>
