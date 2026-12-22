@@ -1,0 +1,54 @@
+name: Import verified public website snapshot
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    if: github.repository == 'travelfrontiers/Travel-Frontiers-Website' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout new website repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          path: target
+      - name: Read pinned public source, without credentials or execution
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: travelfrontiers/Travel-frontiers
+          ref: 67b14a7207fa0c9b8aeac01bf429b9e149384ce0
+          path: original
+          persist-credentials: false
+      - name: Copy only approved files and verify every hash
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import hashlib, json, pathlib, shutil
+          source=pathlib.Path('original').resolve(); dest=pathlib.Path('target').resolve()
+          entries=json.loads((dest/'site-source-manifest.json').read_text())['files']
+          for entry in entries:
+              rel=pathlib.PurePosixPath(entry['path'])
+              assert not rel.is_absolute() and '..' not in rel.parts and '.git' not in rel.parts and rel.name != 'CNAME'
+              t=dest/rel
+              if not entry['preseed']:
+                  p=source/rel
+                  assert p.is_file() and not p.is_symlink() and p.resolve().is_relative_to(source)
+                  assert hashlib.sha256(p.read_bytes()).hexdigest()==entry['sha256'], str(rel)
+                  t.parent.mkdir(parents=True, exist_ok=True)
+                  shutil.copy2(p,t)
+              assert t.is_file() and hashlib.sha256(t.read_bytes()).hexdigest()==entry['sha256'], str(rel)
+          print(f'Validated {len(entries)} approved files; no CNAME or repository history copied.')
+          PY
+      - name: Commit only to the new repository
+        working-directory: target
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add --all
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Import verified public website files only'
+          git push origin HEAD:main

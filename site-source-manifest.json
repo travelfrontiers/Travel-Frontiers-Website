@@ -1,0 +1,720 @@
+{
+  "source_commit": "67b14a7207fa0c9b8aeac01bf429b9e149384ce0",
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "27dc35ca13f5a87a16e29f88c5eaf6c5008d4becde9349b770c5de48dca869a8",
+      "preseed": true
+    },
+    {
+      "path": "README.md",
+      "sha256": "3477a65122a91caf096699cd49de6a5735e355eea3c5499cd5e97e8306a828db",
+      "preseed": true
+    },
+    {
+      "path": "admin/index.html",
+      "sha256": "1e1b208720b115b0ec9bcbed707e0aca4838e984c85feb7e3e52aa89bb7f1ab0",
+      "preseed": false
+    },
+    {
+      "path": "en/index.html",
+      "sha256": "600730093f6efb25981ea67b7a262c009e468e1066e3c8dd0ec31726297048a4",
+      "preseed": false
+    },
+    {
+      "path": "favicon.ico",
+      "sha256": "b5abf5b3a66ad36758f81d6fa8c06518b236c30b241db51fe37f4b3201b3c9b6",
+      "preseed": false
+    },
+    {
+      "path": "forum/comments/iceland-budget-tips.json",
+      "sha256": "69d6b5ec766276204d44092506ee3301b6a840ebcf0dcc6c138113f0b30c0574",
+      "preseed": false
+    },
+    {
+      "path": "forum/comments/iceland-hiking-guide.json",
+      "sha256": "f01f0994b981ca973f5048911ef6be03161c4e24aeec99ca1822bad6e5429839",
+      "preseed": false
+    },
+    {
+      "path": "forum/comments/japan-tokyo-itinerary.json",
+      "sha256": "27e4d9a05d36e42c0da2f596c3e2ebc2bf134784f1ea08133f577ce3015312ba",
+      "preseed": false
+    },
+    {
+      "path": "forum/comments/malta-best-restaurants.json",
+      "sha256": "1fe2dff5eae661cd42c8f3e041081639d09a40f72514dd452d37851c431a374f",
+      "preseed": false
+    },
+    {
+      "path": "forum/comments/malta-hidden-gems.json",
+      "sha256": "f7ab8dcfd47ab0e3366209b92366a1aa012602dfc472fcd0168e7e514e208495",
+      "preseed": false
+    },
+    {
+      "path": "forum/img/3-dias-em-paris-arquitetura-e-gastronomia.png",
+      "sha256": "8a9e726418ff63fcd8670d05aaa4d53a739b61c29b110b5548812f5c464aae62",
+      "preseed": false
+    },
+    {
+      "path": "forum/img/4-dias-costa-amalfitana-italia-imperdiveis.png",
+      "sha256": "7dd327d54c0034248dc5a0ae9d6b2ac2742c76bb70fbfed19f5ad9912c7917b6",
+      "preseed": false
+    },
+    {
+      "path": "forum/img/4-dias-em-praga-historia-e-gastronomia.png",
+      "sha256": "aab1dbc70a5f8ac7c9f0b00daa68b4e8b2ee940941d7f2c3fa34b5371d959004",
+      "preseed": false
+    },
+    {
+      "path": "forum/img/bulgaria-segredos.png",
+      "sha256": "01587a583b273ba338c40e3bbbe989f49878fcdcfbfe3ddf1cb2344aaf53f0c6",
+      "preseed": false
+    },
+    {
+      "path": "forum/img/iceland-budget.png",
+      "sha256": "91e219adbe0924ff97692b0298ac96f479d13c39d86d3968263e929e578a11ad",
+      "preseed": false
+    },
+    {
+      "path": "forum/img/iceland-hiking.png",
+      "sha256": "0ae97dea52d73855c3c93eb6fd15746b198a9a8dbb786ddb00c5dec5c7655b27",
+      "preseed": false
+    },
+    {
+      "path": "forum/img/japan-tokyo.png",
+      "sha256": "8e956b52a0e534ce0f14706c6654e0aab15342443eb863ff1a98def93828d25f",
+      "preseed": false
+    },
+    {
+      "path": "forum/img/malta-beach.png",
+      "sha256": "e83bf9ae07835efd49589d01a12dd3b2a21be40afaed695171857672b32ee241",
+      "preseed": false
+    },
+    {
+      "path": "forum/img/malta-restaurant.png",
+      "sha256": "40f5007c10ea673dd6113271e05f4eaa960a445f23e6074bbc8c6a5b7392f864",
+      "preseed": false
+    },
+    {
+      "path": "forum/img/melhores-mercados-de-natal-escapadinha-tres-dias.png",
+      "sha256": "2eaf393fd92c37ac968f0130dd46517a7ee5a60f29e56c8334ca3456a1cf4a5e",
+      "preseed": false
+    },
+    {
+      "path": "forum/img/quioto-japan.png",
+      "sha256": "a9437d0d9b85bbe006b6649bf43ad57de5ae1587d7a008f9f126fadade1ca94b",
+      "preseed": false
+    },
+    {
+      "path": "forum/img/sargaco-nas-caraibas-e-dicas-para-ferias.png",
+      "sha256": "7255a67a7367c1a96b83d3dded22fbf2734396bdb8a0f65c966acccde6870d57",
+      "preseed": false
+    },
+    {
+      "path": "forum/img/sicilia.png",
+      "sha256": "7801c8dc5ac86bc4e9117b38793d8eb9eab091be92d6215e79fc550f076d80e7",
+      "preseed": false
+    },
+    {
+      "path": "forum/index.html",
+      "sha256": "e7dd0b15e4e4388664049b920904b0e0b7f57aff314e290e34a3ecb728486b8c",
+      "preseed": false
+    },
+    {
+      "path": "forum/post.html",
+      "sha256": "81ee44d23198b512a82167641647ac67748115d2d58dd6b0c66799f4b3d53445",
+      "preseed": false
+    },
+    {
+      "path": "forum/posts/3-dias-em-paris-arquitetura-e-gastronomia.json",
+      "sha256": "560bc2ce6e85519a74d9f8df0501ecddfe174567ba8d81482c65725f2fc5e75c",
+      "preseed": false
+    },
+    {
+      "path": "forum/posts/4-dias-costa-amalfitana-italia-imperdiveis.json",
+      "sha256": "e17a2095b5d3dd23139ce02348076ac22639ce380891641ee16a8aa71c65138e",
+      "preseed": false
+    },
+    {
+      "path": "forum/posts/4-dias-em-praga-historia-e-gastronomia.json",
+      "sha256": "02e4a9d6d49325f4a7b4cf20d98c5da70ba835424a15c92eb7470265b01c5cd8",
+      "preseed": false
+    },
+    {
+      "path": "forum/posts/bulgaria-segredos.json",
+      "sha256": "b3a85e676e00e22901a650151fe92a5fbbf2ac3e5b3834040b5a3cb08b4fade3",
+      "preseed": false
+    },
+    {
+      "path": "forum/posts/iceland-budget-tips.json",
+      "sha256": "c7d64eb3e85ae64b434512f1fa2dd67a61ba396db17cd6916627dd92d5e91833",
+      "preseed": false
+    },
+    {
+      "path": "forum/posts/iceland-hiking-guide.json",
+      "sha256": "98c1b7026e01a22626ff93058d2d490b937f15f8cf71cd4f4d5ea9c8d272301e",
+      "preseed": false
+    },
+    {
+      "path": "forum/posts/index.json",
+      "sha256": "aa3a8712599eea046b06a55d61bda296f319e72710a7db57c286958b259f0022",
+      "preseed": false
+    },
+    {
+      "path": "forum/posts/japan-tokyo-itinerary.json",
+      "sha256": "479e118da1d3511c05a2e493e6a1ea65ba092ad11b34b9b97071ab7090375bb2",
+      "preseed": false
+    },
+    {
+      "path": "forum/posts/malta-hidden-gems.json",
+      "sha256": "10cbd86207bf9463ed567c88d3cca1286e0f5a742b9cedb0d47f0d2fbfc95be3",
+      "preseed": false
+    },
+    {
+      "path": "forum/posts/melhores-mercados-de-natal-escapadinha-tres-dias.json",
+      "sha256": "397a90044440b01c2f0827ea0ac83ca955cacfd02c6e0689215f025d4ecd4cea",
+      "preseed": false
+    },
+    {
+      "path": "forum/posts/quioto-japan.json",
+      "sha256": "6afbbd3d8324d64fcf3deb27d1fbca653ae84e1dcf20dc216d2a9a9f5fe13015",
+      "preseed": false
+    },
+    {
+      "path": "forum/posts/sargaco-nas-caraibas-e-dicas-para-ferias.json",
+      "sha256": "725767b45a836f627dc5a5b0e0c6f61e228ae442364d2bbe9f4e50bea7d9e48b",
+      "preseed": false
+    },
+    {
+      "path": "forum/posts/sicilia.json",
+      "sha256": "1628e1d739022b2a2d9814c4188060ae9053c883cb3b46945ad4bddd0fd4c75b",
+      "preseed": false
+    },
+    {
+      "path": "forum/script.js",
+      "sha256": "c6c460f1b9146fc94bc50a404bef800d7fc4c1d4959d1ecffc8edae8a3f20c8b",
+      "preseed": false
+    },
+    {
+      "path": "forum/style.css",
+      "sha256": "0be3809d2b2f7045345c33a867cdd64cad0d2f9a61391b9488d283281eecc515",
+      "preseed": false
+    },
+    {
+      "path": "fr/index.html",
+      "sha256": "d330a7e4f3a208103f0f3b780d0a97e37b30e06db61100aae70ed999c062ff34",
+      "preseed": false
+    },
+    {
+      "path": "img/Bangkok.jpg",
+      "sha256": "67b91b7c4ee33d72d82ff6ee58edcc83c9d0a012ad7d32a4105e4521f098e2eb",
+      "preseed": false
+    },
+    {
+      "path": "img/Bangkok.webp",
+      "sha256": "8aa67b53e73c02148edcd759edb30aec81c54cbf4b1b5411d1776b063737565a",
+      "preseed": false
+    },
+    {
+      "path": "img/China.JPG",
+      "sha256": "033049f2529ca84c78ab6e261dc064f914572454aaa87718822d2f6d45e8b350",
+      "preseed": false
+    },
+    {
+      "path": "img/China.jpg",
+      "sha256": "033049f2529ca84c78ab6e261dc064f914572454aaa87718822d2f6d45e8b350",
+      "preseed": false
+    },
+    {
+      "path": "img/China.webp",
+      "sha256": "84b20acc2d007714c197fa7e79941f1e9a42ef083ee5ea7094a888b6e08ef147",
+      "preseed": false
+    },
+    {
+      "path": "img/Dinamarca.jpg",
+      "sha256": "395c72857e004edc6aa7bb71bcb549fcb9cd46511f917d80dbaba530dcbd85cb",
+      "preseed": false
+    },
+    {
+      "path": "img/Dinamarca.webp",
+      "sha256": "9fd98982955534b66355649ea69e135a16e7597e5493ff973b66438c58292a05",
+      "preseed": false
+    },
+    {
+      "path": "img/Egipto.jpg",
+      "sha256": "d0296410dd1da9fdca68f4b9c93f8527a8599793f31f21e9a6ccb03d0a2c910f",
+      "preseed": false
+    },
+    {
+      "path": "img/Egipto.webp",
+      "sha256": "327819ec29c06c8ab5eb51f4947d5947644d7e173a6776d1f66644796c6e7bb0",
+      "preseed": false
+    },
+    {
+      "path": "img/Escocia.jpg",
+      "sha256": "d2d9804b83fa19eea5445aab3b2fea1c52e1b22e17757933cec9719dcdb887c8",
+      "preseed": false
+    },
+    {
+      "path": "img/Escocia.webp",
+      "sha256": "ce74e85e4bb4a81a8f3bd402320cdd18eedc047b747c29ec35a6f1cc25699df7",
+      "preseed": false
+    },
+    {
+      "path": "img/Fiordes.jpg",
+      "sha256": "8d4459f273042cc4d53d63431cefe356f5768f873f14a49470bd26f1c994c9b8",
+      "preseed": false
+    },
+    {
+      "path": "img/Fiordes.webp",
+      "sha256": "622c8129ec1a2489c584b4ec60ff52d33e7ccff9180b28af130eab5fb16432dd",
+      "preseed": false
+    },
+    {
+      "path": "img/IMG_7336.jpeg",
+      "sha256": "9e55b0b5b1cd8da11453c3bace3ab76767655c297c98da1d67cb5d8a8f9b32ca",
+      "preseed": false
+    },
+    {
+      "path": "img/IMG_7336.webp",
+      "sha256": "b3c509195b4416592f766b7fc9da835b9f62b51706c771af1d0c08f59c624044",
+      "preseed": false
+    },
+    {
+      "path": "img/IMG_8984.jpeg",
+      "sha256": "1f3df6b67db65937da0af24683ce7aa79f279f96ac6913bdae4cc57de2cb6369",
+      "preseed": false
+    },
+    {
+      "path": "img/IMG_8984.webp",
+      "sha256": "dc6f726100a27dd30870fe29439f5e4702df524f8517dd3015b4728507a9b92f",
+      "preseed": false
+    },
+    {
+      "path": "img/Istambul.JPG",
+      "sha256": "89a82ac59210aaf13e1bc54b362dd669dbfb141bd0f320e176fe235831a88e7d",
+      "preseed": false
+    },
+    {
+      "path": "img/Istambul.webp",
+      "sha256": "7a1b8a8024d59693d60d28015c49bd4b096692e5b4a10bf1ee574aad26329aec",
+      "preseed": false
+    },
+    {
+      "path": "img/Japao.jpg",
+      "sha256": "7c03439a032ac2f4de5e0cb66f733ceb21832346660a9e2465c8c31c38ef743c",
+      "preseed": false
+    },
+    {
+      "path": "img/Japao.webp",
+      "sha256": "df20b2ba041fa035396945bab01a401f1aae1c697e981bc355e47f5cd1736571",
+      "preseed": false
+    },
+    {
+      "path": "img/Jessica.webp",
+      "sha256": "123e1ed8491d5a4f0e12e70d17ec6991d987930c1f4d74b997a75d659bd55778",
+      "preseed": false
+    },
+    {
+      "path": "img/Marrocos.jpg",
+      "sha256": "d63138cda539e96dd7e0156127bc228c096a16d3e3b6a7984d8deb5e59a6798c",
+      "preseed": false
+    },
+    {
+      "path": "img/Marrocos.webp",
+      "sha256": "5baafc9d2df268ba3915f035975169fa6d079f4bb8b7ecfaf1bb0e0830ee1cef",
+      "preseed": false
+    },
+    {
+      "path": "img/Mexico.jpg",
+      "sha256": "42b019d968097d791eeb9079d24a5fb64175f010da57be7a9807612fec36dbc2",
+      "preseed": false
+    },
+    {
+      "path": "img/Mexico.webp",
+      "sha256": "79982dabfff361f829ff8a08e2f47d0aac6e6ad612663b1196847a5082a5eeda",
+      "preseed": false
+    },
+    {
+      "path": "img/Moscovo.JPG",
+      "sha256": "2796f05f123123db15a48d962c66172318c4919e6dc2f9627238030309a654e8",
+      "preseed": false
+    },
+    {
+      "path": "img/Moscovo.webp",
+      "sha256": "d829fe164ddcf71dc3ef47ab72327226a8422233b2a2d8dd664f232ce9d14851",
+      "preseed": false
+    },
+    {
+      "path": "img/TF_MINI.jpeg",
+      "sha256": "6dd652f3095697631e27198fbd697072397fc4ff5cf28fe5302551a1dba8db67",
+      "preseed": false
+    },
+    {
+      "path": "img/TF_MINI.webp",
+      "sha256": "6ab1a6cacf284de672923b2cab83455db16e0cf18cb125f910a44c5d9836c2e1",
+      "preseed": false
+    },
+    {
+      "path": "img/TF_globnobg2.png",
+      "sha256": "99f0e23eb0ae2526d65156d2d6fba11375e09393037c69023e844f39f0b43465",
+      "preseed": false
+    },
+    {
+      "path": "img/TF_globnobg2.webp",
+      "sha256": "68577b46b7a52254fa4bec5486a8da485a3a3cf945ee9b38e7e09ed8bbcbe148",
+      "preseed": false
+    },
+    {
+      "path": "img/TF_nobg2.png",
+      "sha256": "d9e1333281500b8d81579b858865a468586745b6fa4a6ebf53c085744f8d26dd",
+      "preseed": false
+    },
+    {
+      "path": "img/TF_nobg2.webp",
+      "sha256": "d0eedf7a84a60be3daa8b8a110f615298a23d1e41f7a3e0f0a797ee5c55f63fd",
+      "preseed": false
+    },
+    {
+      "path": "img/Veneza.jpeg",
+      "sha256": "e9222c2bba4b2bf0b84cf82c5b9fd28fb61f2bf6625e1bd2f1683af258289db1",
+      "preseed": false
+    },
+    {
+      "path": "img/Veneza.jpg",
+      "sha256": "e9222c2bba4b2bf0b84cf82c5b9fd28fb61f2bf6625e1bd2f1683af258289db1",
+      "preseed": false
+    },
+    {
+      "path": "img/Veneza.webp",
+      "sha256": "dfd0369aa8e1f2b02874f0a87898c15597798779e31a9b688b3b37d8b983d4ec",
+      "preseed": false
+    },
+    {
+      "path": "img/favicon.ico",
+      "sha256": "b5abf5b3a66ad36758f81d6fa8c06518b236c30b241db51fe37f4b3201b3c9b6",
+      "preseed": false
+    },
+    {
+      "path": "img/logo-new-TF2.png",
+      "sha256": "0ee92536e64f3f4a97ab7b7b16bce9cf10523bb18cb25051d0b28ae444b4d539",
+      "preseed": false
+    },
+    {
+      "path": "img/logo-new-TF2.webp",
+      "sha256": "e2d582c53fa447a2b6da24b29f0e144fb5c48b9016044c6d3e7e265a305f65ac",
+      "preseed": false
+    },
+    {
+      "path": "img/logo-new-nobgTF.png",
+      "sha256": "0268a95ae677c14a95f8b3c6f77e3ed2e80d00cc4677d1879c17adbb5bc5d9b9",
+      "preseed": false
+    },
+    {
+      "path": "img/logo-new-nobgTF.webp",
+      "sha256": "470014b14ecc7fd7ac9e5d9c2c143192551add680426e44ce327706cdb37d676",
+      "preseed": false
+    },
+    {
+      "path": "img/logo-newTF.png",
+      "sha256": "248a48b32a4ffd700df7647170bff817289875f7a73c9134231d9ddaa2d4556a",
+      "preseed": false
+    },
+    {
+      "path": "img/logo-newTF.webp",
+      "sha256": "34634c11ee1b83c599f0b0a8489bb8062c0c0915eb09af106cc6180a17201ad8",
+      "preseed": false
+    },
+    {
+      "path": "img/logo-nobg-TF.png",
+      "sha256": "613ac50f8944429e157b05c4a9ba67527711cdc53709a6dbc8365ad54f871f4c",
+      "preseed": false
+    },
+    {
+      "path": "img/logo-nobg-TF.webp",
+      "sha256": "b33c786ed4266dcea665e6be658c61c7692fa7487eb4592525a8b2578acc2f2f",
+      "preseed": false
+    },
+    {
+      "path": "img/og-image.png",
+      "sha256": "5dffacdd2a91de1f54a28539456818acc2ca3b2984e762756e762bdcf3651067",
+      "preseed": false
+    },
+    {
+      "path": "img/og-image.webp",
+      "sha256": "460275753f9af1e7f057137732bf42b907abc2a739d6715b45cc1a91ea7be449",
+      "preseed": false
+    },
+    {
+      "path": "img/promotions/cruise.png",
+      "sha256": "bdca14378e457c7731bc7001ccf08102fa3c66fa2a603ec239e632106860271c",
+      "preseed": false
+    },
+    {
+      "path": "img/promotions/cruise.webp",
+      "sha256": "0c83c7e57f98d5ed603308dbe63559cc342e7ef37eb952014760e4c03c9de362",
+      "preseed": false
+    },
+    {
+      "path": "img/promotions/malta.png",
+      "sha256": "77e64e40dfec7f810949d5192b26135d8be4548ed1e1f04916acdc1f0e997c25",
+      "preseed": false
+    },
+    {
+      "path": "img/promotions/malta.webp",
+      "sha256": "ce727bc678b40ab54f8e54a3f52507c9741c221c9cc3312ed2c09770ceb9fed0",
+      "preseed": false
+    },
+    {
+      "path": "index.html",
+      "sha256": "102e7602da5fe20190beb8d938e9bfcf7cd921868768df1f53003dd329c6688f",
+      "preseed": false
+    },
+    {
+      "path": "landing-theme.css",
+      "sha256": "c78b67d48869b2c775ddf979f622377ec2405e7b3508cc7d740ddbafedd663b9",
+      "preseed": false
+    },
+    {
+      "path": "legacy-app/app.html",
+      "sha256": "196084b31db5418c9e24a0d294dda046f77cdb7f1a74d019bf082a012b42b200",
+      "preseed": false
+    },
+    {
+      "path": "legacy-app/app.js",
+      "sha256": "0c3c12817361ca7b02982543757c158d0cf18879b773795f99d89a8a55ebddd6",
+      "preseed": false
+    },
+    {
+      "path": "legacy-app/appstyle.css",
+      "sha256": "707197c6311626edd74539db9596eb28a30377664b5a5a608edbdfa20d128f20",
+      "preseed": false
+    },
+    {
+      "path": "og-image.png",
+      "sha256": "5dffacdd2a91de1f54a28539456818acc2ca3b2984e762756e762bdcf3651067",
+      "preseed": false
+    },
+    {
+      "path": "politica-cookies.html",
+      "sha256": "22c2630b6ff6814de637971fae55916f1deeebe5a5108bb0282408ea2c846fde",
+      "preseed": false
+    },
+    {
+      "path": "privacy.html",
+      "sha256": "09bd1d5f566839a029a910803c93a87c5fc3625345bcf1f40f695529cfa4e42e",
+      "preseed": false
+    },
+    {
+      "path": "privacy.js",
+      "sha256": "806c5147e2f59fa0cf6af102bce2fd0e5df402dc451a9aba3d1a531f33db80ae",
+      "preseed": false
+    },
+    {
+      "path": "promotions.html",
+      "sha256": "20fb97a89192832b3f7696041c7d7a49c0d558a5c672b8c9c6ec4581de726f18",
+      "preseed": false
+    },
+    {
+      "path": "public/apple-touch-icon.png",
+      "sha256": "b620507312c5e97566a3c6cfaf99144fefc18a0da7d941401dfa0f5f58fb0368",
+      "preseed": false
+    },
+    {
+      "path": "public/email-signature-inline.jpg",
+      "sha256": "a0e682a162a40e9796749db5d99a894fbff9d774a7b9a06cedaf0459525ab891",
+      "preseed": false
+    },
+    {
+      "path": "public/email-signature.png",
+      "sha256": "c9614e7d10f2b5c1ab4bbc62b45bfc99691482cd45102ad1110547a5e86b2833",
+      "preseed": false
+    },
+    {
+      "path": "public/favicon.ico",
+      "sha256": "b5abf5b3a66ad36758f81d6fa8c06518b236c30b241db51fe37f4b3201b3c9b6",
+      "preseed": false
+    },
+    {
+      "path": "public/file.svg",
+      "sha256": "2b67812c325c199a02536cdbeea0c593a72f707d323b72ee3e08dbab06753bd4",
+      "preseed": false
+    },
+    {
+      "path": "public/globe.svg",
+      "sha256": "b614b9bf183925957661ac851498fe1d8029fd43a62fbfed86f9e2624a57e7cf",
+      "preseed": false
+    },
+    {
+      "path": "public/itinerary-covers/chen-clan.jpg",
+      "sha256": "4d3923c19a726c274df21fac4b5758e3ffd689e3927ed54c5049242ba4e5b423",
+      "preseed": false
+    },
+    {
+      "path": "public/itinerary-covers/credits.json",
+      "sha256": "b8b0e1f4e45f6b91030e2adcbd7a1f5f6c3d6f5acca1ea3e2e633b8ee5f336d2",
+      "preseed": false
+    },
+    {
+      "path": "public/itinerary-covers/hk-harbour-night.jpg",
+      "sha256": "26b4fa610db40bc3ce15d835c6c829b4c575ea561acc94a7cc45ec964bfdfe6b",
+      "preseed": false
+    },
+    {
+      "path": "public/itinerary-covers/hong-kong-skyline.jpg",
+      "sha256": "d0af65ef520feeeebc4fccf2c62b9c8837433da8fc036703c0d2ec844ec5e767",
+      "preseed": false
+    },
+    {
+      "path": "public/itinerary-covers/lantau-buddha.jpg",
+      "sha256": "76c451ad0d53e9fc3d49a2154bc49fd0a867646da9e5a70431c1c8058a2eac76",
+      "preseed": false
+    },
+    {
+      "path": "public/itinerary-covers/senado-square.jpg",
+      "sha256": "c0bb20dc869c639d0042f6491655675de60b5a58e650ea24ae8545b930199d3c",
+      "preseed": false
+    },
+    {
+      "path": "public/itinerary-covers/tianmen.jpg",
+      "sha256": "f3e508943266ca80f3484841600b5b8f042578f06774bf0006d4984f3e84b294",
+      "preseed": false
+    },
+    {
+      "path": "public/itinerary-covers/victoria-harbour.jpg",
+      "sha256": "d6d3167a27843228ac76fd67d16aeea8ffdecd1c8b3219ffbf6716a38619f633",
+      "preseed": false
+    },
+    {
+      "path": "public/itinerary-covers/yangshuo-li-river.jpg",
+      "sha256": "bb029d85afc0e2c961d1ff7b9fc80cf61e12af7009a895b4008051dd07ea908d",
+      "preseed": false
+    },
+    {
+      "path": "public/itinerary-covers/yangshuo-panorama.jpg",
+      "sha256": "9e147f3922a36197109640f68dd35d2517825986b610eeff83918ef3f233e61a",
+      "preseed": false
+    },
+    {
+      "path": "public/itinerary-covers/yangshuo-terraces.jpg",
+      "sha256": "f85fc2a504c17ea6176cabe1d74b88413d98bc1279a3218ec5f85d65fdb09ac2",
+      "preseed": false
+    },
+    {
+      "path": "public/itinerary-covers/yulong.jpg",
+      "sha256": "b6a3ad7ecfca6d7096cec21cf3a09adcc252be67d161e736cee76305e0e3d552",
+      "preseed": false
+    },
+    {
+      "path": "public/logo-footer.png",
+      "sha256": "248a48b32a4ffd700df7647170bff817289875f7a73c9134231d9ddaa2d4556a",
+      "preseed": false
+    },
+    {
+      "path": "public/logo-tiny.png",
+      "sha256": "961939ea1ea136172a4b85086673a0c39d98910de086da24e4cc339da3f0d004",
+      "preseed": false
+    },
+    {
+      "path": "public/logo.png",
+      "sha256": "090c50508a9daca930f4a5b5c864682e7aaffbf45fd6a3931b531b8481ded56a",
+      "preseed": false
+    },
+    {
+      "path": "public/next.svg",
+      "sha256": "55995dfad6ecb4945a1e856ddca03c5e16aa5bf13fd21b4df6a74ae79357bcfc",
+      "preseed": false
+    },
+    {
+      "path": "public/og-image.png",
+      "sha256": "5dffacdd2a91de1f54a28539456818acc2ca3b2984e762756e762bdcf3651067",
+      "preseed": false
+    },
+    {
+      "path": "public/robots.txt",
+      "sha256": "eca4dd270e09c8855a94dc5c83a6882060cc87cd699bca20ebcb62d0e1d63adc",
+      "preseed": false
+    },
+    {
+      "path": "public/site-theme.css",
+      "sha256": "71eb2e80a2b82dfbe4c644bf6a92bdefef337dc34538ab8bd5c050a7c31be4b9",
+      "preseed": false
+    },
+    {
+      "path": "public/site-theme.js",
+      "sha256": "508fb77e8659e58fad09d30d99923b5a70c0a8c0f953f35d45fbc2dae6d055bf",
+      "preseed": false
+    },
+    {
+      "path": "public/travel-frontiers-logo-black.webp",
+      "sha256": "6ab1a6cacf284de672923b2cab83455db16e0cf18cb125f910a44c5d9836c2e1",
+      "preseed": false
+    },
+    {
+      "path": "public/vercel.svg",
+      "sha256": "f081337b2fee635b455b63275406a3e7f39d6a014e25ad90dab5a67e62a12ac4",
+      "preseed": false
+    },
+    {
+      "path": "public/window.svg",
+      "sha256": "644768c4aaeb4767bce293344eeb0c125fb804a94d801440424072202d85e3a1",
+      "preseed": false
+    },
+    {
+      "path": "robots.txt",
+      "sha256": "5b138319d8e87c8be0d376b94a51339c942406a6993b289fc2f15e9b21e3c242",
+      "preseed": false
+    },
+    {
+      "path": "script.js",
+      "sha256": "619e16adceb827345091ba9ea979592a3fd76db7c70e88ed606e4952c5e6e164",
+      "preseed": false
+    },
+    {
+      "path": "scripts/build-forum-pages.py",
+      "sha256": "5d16096f62199de33cfe0bc095f189a795a8b649acae1021f65e702075184b06",
+      "preseed": true
+    },
+    {
+      "path": "scripts/forum-pages-requirements.txt",
+      "sha256": "0016a310870de35ef254a51f9148455961505ad2aa34f1c721ef94a6b548ef9e",
+      "preseed": false
+    },
+    {
+      "path": "scripts/sync-post-to-index.py",
+      "sha256": "fad67d518c6c6efa8a4706e51862867382754f253c8741ebe46967ce8106891f",
+      "preseed": false
+    },
+    {
+      "path": "scripts/verify-forum-pages.py",
+      "sha256": "9222f0d3004c463c86d6401b617230cfd6fa22185cb92772654d6efb22303166",
+      "preseed": true
+    },
+    {
+      "path": "seguros/index.html",
+      "sha256": "498badee783e509e0ddf0fd06e354c5c03ca13c0d0608ddc32490998cf4e300c",
+      "preseed": false
+    },
+    {
+      "path": "site-navigation.css",
+      "sha256": "b63e56bd7e26eb619be1674e74d382cb30aab603fa587b4fbfb8533e9e210a52",
+      "preseed": false
+    },
+    {
+      "path": "sitemap.xml",
+      "sha256": "53be04f00b2fef8cbcc00712525bd2504b5988ea37d3a65d835e03d4df902409",
+      "preseed": false
+    },
+    {
+      "path": "style.css",
+      "sha256": "fd372132f774a610595650715b7fc467c94f965a0174ac9c52bf99bed35d1b3b",
+      "preseed": false
+    },
+    {
+      "path": "terms.html",
+      "sha256": "3fe9286f0f57070237586979d84845fbd57deedff4350cfdaf8437abdec42fc2",
+      "preseed": false
+    }
+  ]
+}

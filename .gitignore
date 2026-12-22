@@ -1,0 +1,8 @@
+# Local build output and credentials only; never commit private app data.
+_pages/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.pem
+*.key
